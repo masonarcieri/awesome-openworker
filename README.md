@@ -1,5 +1,10 @@
 # Awesome OpenWorker [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="media/banner-dark.png">
+	<img src="media/banner-light.png" alt="Awesome OpenWorker: coworkers, skills, MCP configs and guides" width="100%">
+</picture>
+
 > Coworkers, skills, MCP configs, guides and resources for OpenWorker, the open-source AI coworker from Andrew Ng.
 
 OpenWorker is a free desktop app for macOS and Windows that does real work across your files, email, calendar, Slack and terminal, using whichever model you bring, local ones included. This list collects the best stuff around it, plus things you can use right now: 6 coworkers, 12 skills, 17 MCP configs, 10 guides and 27 gotchas you'd otherwise find the hard way, all built from reading OpenWorker's source and docs.
