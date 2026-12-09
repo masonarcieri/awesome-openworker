@@ -2,7 +2,7 @@
 
 > Coworkers, skills, MCP configs, guides and resources for OpenWorker, the open-source AI coworker from Andrew Ng.
 
-OpenWorker is a free desktop app for macOS and Windows that does real work across your files, email, calendar, Slack and terminal, using whichever model you bring, local ones included. This list collects the best stuff around it, plus things you can use right now: 6 coworkers, 12 skills, 17 MCP configs and 10 guides, all built from reading OpenWorker's source and docs.
+OpenWorker is a free desktop app for macOS and Windows that does real work across your files, email, calendar, Slack and terminal, using whichever model you bring, local ones included. This list collects the best stuff around it, plus things you can use right now: 6 coworkers, 12 skills, 17 MCP configs, 10 guides and 27 gotchas you'd otherwise find the hard way, all built from reading OpenWorker's source and docs.
 
 Community-made. Not affiliated with OpenWorker or DeepLearning.AI.
 
@@ -43,6 +43,7 @@ Community-made. Not affiliated with OpenWorker or DeepLearning.AI.
 
 Written for this list, from OpenWorker's source and docs.
 
+- [Things nobody tells you](https://github.com/masonarcieri/awesome-openworker/blob/main/tips.md) - 27 gotchas found by reading OpenWorker's source, each with the fix.
 - [Windows](https://github.com/masonarcieri/awesome-openworker/blob/main/guides/windows.md) - SmartScreen, where files live, PowerShell, the hidden-account sandbox and its network gotchas.
 - [Linux and servers](https://github.com/masonarcieri/awesome-openworker/blob/main/guides/linux-and-servers.md) - Install the CLI, reach your app over SSH or Tailscale, join, and keep it running as a service.
 - [Local models](https://github.com/masonarcieri/awesome-openworker/blob/main/guides/local-models.md) - Ollama, LM Studio, llama.cpp, vLLM, Jan, Docker and mlx-lm, plus the context-window trap that makes local models act lost.
