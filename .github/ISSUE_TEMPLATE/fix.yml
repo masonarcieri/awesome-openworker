@@ -1,0 +1,23 @@
+name: Something's wrong
+description: A broken link, an outdated guide, or a skill or coworker that doesn't work
+labels: [fix]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      placeholder: guides/local-models.md, skills/inbox-triage, ...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong
+      description: What happened, and what you expected. For skills and coworkers, include your OpenWorker version, model and OS.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A docs page, release note or line of OpenWorker code that shows the right answer, if you have one
